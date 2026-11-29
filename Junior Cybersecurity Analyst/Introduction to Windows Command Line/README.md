@@ -112,5 +112,3 @@ A firm grasp of the following module can be considered a prerequisite for the su
 - Windows Fundamentals
 
 ---
-
-**Source:** Hack The Box Academy — Introduction to Windows Command Line
