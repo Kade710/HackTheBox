@@ -1946,12 +1946,14 @@ Security classifications require supporting evidence, authorization context, and
 
 Question 1
 What command string can we use to view the help documentation for the command Get-Location? (full string)
+- **Answer:** [REDACTED]
 
 Question 2
 What command can we use to show us our current location on the host system?
-
+- **Answer:** [REDACTED]
 
 Question 3
 What hotkey can be used to clear our input line completely?
+- **Answer:** [REDACTED]
 
 ---
