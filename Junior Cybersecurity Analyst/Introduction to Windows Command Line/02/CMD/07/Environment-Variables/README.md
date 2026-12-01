@@ -1471,8 +1471,6 @@ Environment variable discovery and modification may be associated with different
 - [MITRE ATT&CK - Path Interception by PATH Environment Variable](https://attack.mitre.org/techniques/T1574/007/)
 - [MITRE ATT&CK - Modify Registry](https://attack.mitre.org/techniques/T1112/)
 
-**Source:** Hack The Box Academy — Introduction to Windows Command Line
-
 ---
 Question 1
 What variable scope allows for universal access?
